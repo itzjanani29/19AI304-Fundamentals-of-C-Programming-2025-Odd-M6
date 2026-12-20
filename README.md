@@ -4,7 +4,7 @@
 ## 12. Implementation of programs using structure and union.
 ## 13. Implementation of programs for different storage classes.
 # Ex.No:26
-  Develop a C program using static storage class in function with parameter and without return to display the incremental float values as indicated in the following output.
+ Develop a C program using static storage class in function with parameter and without return to display the incremental float values as indicated in the following output.
 | Input | Output                                       |
 |-------|----------------------------------------------|
 | 1     | 101.25&nbsp;&nbsp;201.50&nbsp;&nbsp;301.75&nbsp;&nbsp;402.00&nbsp;&nbsp;502.75 |
